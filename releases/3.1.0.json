@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "product": "SwiftwaveTweaks",
+  "displayName": "Swiftwave Tweaks",
+  "version": "3.1.0",
+  "releaseDate": "2026-11-11",
+  "channel": "stable",
+  "architecture": "x64",
+  "installer": {
+    "type": "msi",
+    "filename": "SwiftwaveTweaks-3.1.0-x64.msi",
+    "url": "https://swiftwave.github.io/swiftwave-tweaks/3.1.0/SwiftwaveTweaks-3.1.0-x64.msi",
+    "sha256": "bb3983ffd0b5c73b5f4b8de83eb777d17b28865f42d9e3e9250ceec04fff3faf",
+    "size": 58204160,
+    "productVersion": "3.1.0",
+    "upgradeCode": "{85F27C20-60F1-4CEC-AE28-B36F3A7A56F4}",
+    "scope": "machine"
+  },
+  "releaseNotes": "https://github.com/Swiftwave/swiftwave-tweaks/releases/tag/v3.1.0",
+  "compatibility": {
+    "minimumWindowsVersion": "10.0.19041.0",
+    "supportedArchitectures": ["x64"],
+    "requiresDotNetRuntime": false
+  }
+}
