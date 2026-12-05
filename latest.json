@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "product": "SwiftwaveTweaks",
+  "displayName": "Swiftwave Tweaks",
+  "channel": "stable",
+  "version": "3.1.0",
+  "releaseDate": "2026-11-11",
+  "architecture": "x64",
+  "installer": {
+    "type": "msi",
+    "url": "https://swiftwave.github.io/swiftwave-tweaks/3.1.0/SwiftwaveTweaks-3.1.0-x64.msi",
+    "sha256": "bb3983ffd0b5c73b5f4b8de83eb777d17b28865f42d9e3e9250ceec04fff3faf",
+    "size": 58204160
+  },
+  "releaseNotes": "https://github.com/Swiftwave/swiftwave-tweaks/releases/tag/v3.1.0",
+  "metadataUrl": "https://swiftwave.github.io/swiftwave-tweaks/releases/3.1.0.json"
+}
