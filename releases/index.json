@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "product": "SwiftwaveTweaks",
+  "releases": [
+    {
+      "version": "3.1.0",
+      "channel": "stable",
+      "releaseDate": "2026-11-11",
+      "metadataUrl": "https://swiftwave.github.io/swiftwave-tweaks/releases/3.1.0.json"
+    },
+    {
+      "version": "3.0.0",
+      "channel": "stable",
+      "releaseDate": "2026-11-11",
+      "releaseUrl": "https://github.com/Swiftwave/swiftwave-tweaks/releases/tag/v3.0.0"
+    },
+    {
+      "version": "2.0.0",
+      "channel": "stable",
+      "releaseDate": "2026-09-26",
+      "releaseUrl": "https://github.com/Swiftwave/swiftwave-tweaks/releases/tag/v2"
+    },
+    {
+      "version": "1.0.0",
+      "channel": "stable",
+      "releaseDate": "2026-09-04",
+      "releaseUrl": "https://github.com/Swiftwave/swiftwave-tweaks/releases/tag/v1"
+    }
+  ]
+}
